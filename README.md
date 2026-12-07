@@ -1,5 +1,7 @@
 # Angular component for D3.js Calendar Heatmap
 
+[![Angular component for D3.js Calendar Heatmap: screenshot of the live demo](social-preview.png)](https://g1eb.github.io/angular2-calendar-heatmap/)
+
 This [d3.js](https://d3js.org/) heatmap representing time series data is used to visualize tracked time over the past year, showing details for each of the days on demand. Converted into an angular component for your convenience :)
 
 Includes a global overview of multiple years and visualizations of year, month, week and day overview with zoom for details-on-demand.
